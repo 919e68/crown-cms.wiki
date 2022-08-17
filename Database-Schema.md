@@ -26,11 +26,24 @@
 | updated_at    | datetime      |
 
 
+# Project
+
+| Field         | Type          |
+| ------------- | ------------- |
+| id            | bigint        |
+| user_id       | bigint        |
+| name          | string        |
+| deleted_at    | datetime      |
+| created_at    | datetime      |
+| updated_at    | datetime      |
+
+
 # Entity
 
 | Field         | Type          |
 | ------------- | ------------- |
 | id            | bigint        |
+| project_id    | bigint        |
 | name          | string        |
 | deleted_at    | datetime      |
 | created_at    | datetime      |
