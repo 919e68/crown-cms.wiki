@@ -1,16 +1,16 @@
 # User
 
-| Field         | Type          |
-| ------------- | ------------- |
-| id            | primary       |
-| email         | string        |
-| username      | string        |
-| password      | string        |
-| first_name    | string        |
-| last_name     | string        |
-| deleted_at    | datetime      |
-| created_at    | datetime      |
-| updated_at    | datetime      |
+| Field         | Type          | Required   |
+| ------------- | ------------- | ---------- |
+| id            | primary       | yes        |
+| email         | string        | yes        |
+| username      | string        | yes        |
+| password      | string        | yes        |
+| first_name    | string        | yes        |
+| last_name     | string        | yes        |
+| deleted_at    | datetime      | no         |
+| created_at    | datetime      | yes        |
+| updated_at    | datetime      | yes        |
 
 
 # Session
