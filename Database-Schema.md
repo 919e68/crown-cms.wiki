@@ -17,7 +17,20 @@
 
 | Field         | Type          |
 | ------------- | ------------- |
-| id            | primary       |
+| id            | bigint        |
 | name          | string        |
+| deleted_at    | datetime      |
+| created_at    | datetime      |
+| updated_at    | datetime      |
+
+# Field
+
+| Field         | Type          |
+| ------------- | ------------- |
+| id            | bigint        |
+| entity_id     | bigint        |
+| name          | string        |
+| type          | enum          |
+| deleted_at    | datetime      |
 | created_at    | datetime      |
 | updated_at    | datetime      |
