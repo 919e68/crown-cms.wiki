@@ -26,6 +26,20 @@
 | updated_at    | datetime      |           |
 
 
+# Group
+
+| Field         | Type          | Nullable  |
+| ------------- | ------------- | --------- |
+| id            | bigint        |           |
+
+
+# Member
+
+| Field         | Type          | Nullable  |
+| ------------- | ------------- | --------- |
+| id            | bigint        |           |
+
+
 # Project
 
 | Field         | Type          | Nullable  |
@@ -75,3 +89,6 @@
 | deleted_at    | datetime      | yes       |
 | created_at    | datetime      |           |
 | updated_at    | datetime      |           |
+
+
+# Asset
