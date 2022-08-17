@@ -26,18 +26,66 @@
 | updated_at    | datetime      |           |
 
 
+# Access
+
+| Field         | Type          | Nullable  |
+| ------------- | ------------- | --------- |
+| id            | bigint        |           |
+| code          | string        |           |
+| name          | string        |           |
+| description   | string        | yes       |
+| allow         | boolean       |           |
+| deleted_at    | datetime      | yes       |
+| created_at    | datetime      |           |
+| updated_at    | datetime      |           |
+
+
 # Group
 
 | Field         | Type          | Nullable  |
 | ------------- | ------------- | --------- |
 | id            | bigint        |           |
+| name          | bigint        |           |
+| description   | bigint        | yes       |
+| deleted_at    | datetime      | yes       |
+| created_at    | datetime      |           |
+| updated_at    | datetime      |           |
 
 
-# Member
+# GroupMember
 
 | Field         | Type          | Nullable  |
 | ------------- | ------------- | --------- |
 | id            | bigint        |           |
+| group_id      | bigint        |           |
+| user_id       | bigint        |           |
+| deleted_at    | datetime      | yes       |
+| created_at    | datetime      |           |
+| updated_at    | datetime      |           |
+
+
+# GroupAccess
+
+| Field         | Type          | Nullable  |
+| ------------- | ------------- | --------- |
+| id            | bigint        |           |
+| group_id      | bigint        |           |
+| access_id     | bigint        |           |
+| deleted_at    | datetime      | yes       |
+| created_at    | datetime      |           |
+| updated_at    | datetime      |           |
+
+
+# GroupMemberAccess
+
+| Field           | Type          | Nullable  |
+| --------------- | ------------- | --------- |
+| id              | bigint        |           |
+| group_member_id | bigint        |           |
+| access_id       | bigint        |           |
+| deleted_at      | datetime      | yes       |
+| created_at      | datetime      |           |
+| updated_at      | datetime      |           |
 
 
 # Project
@@ -92,3 +140,15 @@
 
 
 # Asset
+
+| Field         | Type          | Nullable  |
+| id            | bigint        |           |
+| user_id       | bigint        |           |
+| project_id    | bigint        | yes       |
+| name          | string        |           |
+| size          | string        |           |
+| mime_type     | string        |           |
+| source        | string        |           |
+| deleted_at    | datetime      | yes       |
+| created_at    | datetime      |           |
+| updated_at    | datetime      |           |
