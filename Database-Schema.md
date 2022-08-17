@@ -30,7 +30,7 @@
 | id            | bigint        |
 | entity_id     | bigint        |
 | name          | string        |
-| type          | enum          |
+| type          | enum [int]    |
 | deleted_at    | datetime      |
 | created_at    | datetime      |
 | updated_at    | datetime      |
