@@ -1,4 +1,6 @@
-# User
+# User & Authentication
+
+## User
 
 | Field         | Type          | Nullable  |
 | ------------- | ------------- | --------- |
@@ -13,7 +15,7 @@
 | updated_at    | datetime      |           |
 
 
-# Session
+## Session
 
 | Field           | Type          | Nullable  |
 | --------------- | ------------- | --------- |
@@ -30,7 +32,7 @@
 | updated_at      | datetime      |           |
 
 
-# Access
+## Access
 
 | Field         | Type          | Nullable  |
 | ------------- | ------------- | --------- |
@@ -44,7 +46,7 @@
 | updated_at    | datetime      |           |
 
 
-# Group
+## Group
 
 | Field         | Type          | Nullable  |
 | ------------- | ------------- | --------- |
@@ -56,7 +58,7 @@
 | updated_at    | datetime      |           |
 
 
-# GroupMember
+## GroupMember
 
 | Field         | Type          | Nullable  |
 | ------------- | ------------- | --------- |
@@ -68,7 +70,7 @@
 | updated_at    | datetime      |           |
 
 
-# GroupAccess
+## GroupAccess
 
 | Field         | Type          | Nullable  |
 | ------------- | ------------- | --------- |
@@ -80,7 +82,7 @@
 | updated_at    | datetime      |           |
 
 
-# GroupMemberAccess
+## GroupMemberAccess
 
 | Field           | Type          | Nullable  |
 | --------------- | ------------- | --------- |
@@ -92,7 +94,10 @@
 | updated_at      | datetime      |           |
 
 
-# Project
+***
+# Content
+
+## Project
 
 | Field         | Type          | Nullable  |
 | ------------- | ------------- | --------- |
@@ -105,7 +110,7 @@
 | updated_at    | datetime      |           |
 
 
-# Entity
+## Entity
 
 | Field         | Type          | Nullable  |
 | ------------- | ------------- | --------- |
@@ -117,7 +122,7 @@
 | created_at    | datetime      |           |
 | updated_at    | datetime      |           |
 
-# Field
+## Field
 
 | Field         | Type          | Nullable  |
 | ------------- | ------------- | --------- |
@@ -131,7 +136,7 @@
 | updated_at    | datetime      |           |
 
 
-# Value
+## Value
 
 | Field         | Type          | Nullable  |
 | ------------- | ------------- | --------- |
@@ -143,9 +148,10 @@
 | updated_at    | datetime      |           |
 
 
-# Asset
+## Asset
 
 | Field         | Type          | Nullable  |
+| ------------- | ------------- | --------- |
 | id            | bigint        |           |
 | user_id       | bigint        |           |
 | project_id    | bigint        | yes       |
