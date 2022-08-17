@@ -47,3 +47,15 @@
 | deleted_at    | datetime      |
 | created_at    | datetime      |
 | updated_at    | datetime      |
+
+
+# Value
+
+| Field         | Type          |
+| ------------- | ------------- |
+| id            | bigint        |
+| field_id      | bigint        |
+| value         | string        |
+| deleted_at    | datetime      |
+| created_at    | datetime      |
+| updated_at    | datetime      |
