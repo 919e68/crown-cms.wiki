@@ -2,15 +2,15 @@
 
 | Field         | Type          | Required   |
 | ------------- | ------------- | ---------- |
-| id            | primary       | yes        |
-| email         | string        | yes        |
-| username      | string        | yes        |
-| password      | string        | yes        |
-| first_name    | string        | yes        |
-| last_name     | string        | yes        |
-| deleted_at    | datetime      | no         |
-| created_at    | datetime      | yes        |
-| updated_at    | datetime      | yes        |
+| id            | primary       | y          |
+| email         | string        | y          |
+| username      | string        | y          |
+| password      | string        | y          |
+| first_name    | string        | y          |
+| last_name     | string        | y          |
+| deleted_at    | datetime      | n          |
+| created_at    | datetime      | y          |
+| updated_at    | datetime      | y          |
 
 
 # Session
