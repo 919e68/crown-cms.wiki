@@ -13,6 +13,19 @@
 | updated_at    | datetime      |
 
 
+# Session
+
+| Field         | Type          |
+| ------------- | ------------- |
+| id            | bigint        |
+| user_id       | bigint        |
+| token         | string        |
+| expires_at    | datetime      |
+| deleted_at    | datetime      |
+| created_at    | datetime      |
+| updated_at    | datetime      |
+
+
 # Entity
 
 | Field         | Type          |
