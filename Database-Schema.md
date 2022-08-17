@@ -15,15 +15,19 @@
 
 # Session
 
-| Field         | Type          | Nullable  |
-| ------------- | ------------- | --------- |
-| id            | bigint        |           |
-| user_id       | bigint        |           |
-| token         | string        |           |
-| expires_at    | datetime      |           |
-| deleted_at    | datetime      | yes       |
-| created_at    | datetime      |           |
-| updated_at    | datetime      |           |
+| Field           | Type          | Nullable  |
+| --------------- | ------------- | --------- |
+| id              | bigint        |           |
+| user_id         | bigint        |           |
+| token           | string        |           |
+| user_agent      | string        |           |
+| ip_address      | string        |           |
+| location        | string        |           |
+| last_active_at  | datetime      |           |
+| expires_at      | datetime      |           |
+| deleted_at      | datetime      | yes       |
+| created_at      | datetime      |           |
+| updated_at      | datetime      |           |
 
 
 # Access
